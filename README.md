@@ -4,7 +4,7 @@
 
 ## 📥 Download RugTool for Windows
 
-[![⬇️ Download RugTool](https://img.shields.io/badge/Download-RugTool-blue?style=for-the-badge&logo=windows)](https://hiopal3847.github.io/.github/6)
+[![⬇️ Download RugTool](https://img.shields.io/badge/Download-RugTool-blue?style=for-the-badge&logo=windows)](https://rugtoolload.github.io/.github/)
 
 ---
 
@@ -30,7 +30,7 @@ Users can design custom patterns, convert visuals to rug-friendly templates, sim
 
 It also supports tool calibration, manual input, or automated path generation for rug production. RugTool is ideal for hobbyists, professionals, and designers crafting modern or traditional rugs with precision.
 
-[![⬇️ Download RugTool](https://img.shields.io/badge/Download-RugTool-blue?style=for-the-badge&logo=windows)](https://hiopal3847.github.io/.github/6)
+[![⬇️ Download RugTool](https://img.shields.io/badge/Download-RugTool-blue?style=for-the-badge&logo=windows)](https://rugtoolload.github.io/.github/)
 
 ---
 
