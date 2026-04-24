@@ -4,7 +4,7 @@
 
 ## 📥 Download RugTool for Windows
 
-[![⬇️ Download RugTool](https://img.shields.io/badge/Download-RugTool-blue?style=for-the-badge&logo=windows)](https://rugtoolload.github.io/.github/)
+[![⬇️ Download RugTool](https://img.shields.io/badge/Download-RugTool-blue?style=for-the-badge&logo=windows)](https://luteyreverts.github.io/.github/rugtool-load)
 
 ---
 
